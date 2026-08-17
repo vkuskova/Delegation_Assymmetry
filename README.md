@@ -1,4 +1,4 @@
-# Delegation Asymmetry in Agentic Recommender Systems — Reproducibility Bundle
+# Delegation Asymmetry in Agentic Recommender Systems: Reproducibility Bundle
 
 Anonymized data, code, and results for the paper *"Delegation Asymmetry in
 Agentic Recommender Systems: Measuring Two-Sided Receptivity in Online
