@@ -1,0 +1,10 @@
+{
+  "k": 5,
+  "audited_cells": "gender x age_band x lang",
+  "pre_coarsening_violations": {
+    "(1.0, '45+', 'en')": 3
+  },
+  "post_coarsening_violations": {},
+  "coarsening": "local recoding: EN female 35-44/45+ merged to 35+ (12 records); numeric age code 3->2 for 3 records",
+  "instrument_a_violations": {}
+}

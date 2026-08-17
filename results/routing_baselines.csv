@@ -1,0 +1,5 @@
+score,auc_strict,auc_soft,top_q_strict,lift_strict
+covariates_only,0.6005,0.5459,0.176,1.4516
+raw_Y5Y6_sum,0.8506,0.8537,0.3664,3.0219
+logit_6items,0.8914,0.9,0.3824,3.1539
+IRT_EAP_leaveY4out,0.8819,0.8905,0.3792,3.1275
