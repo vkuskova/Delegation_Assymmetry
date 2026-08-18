@@ -57,7 +57,7 @@ the analysis coding from raw and asserts row-level equality before writing.
 `code/make_tables.py` renders the paper's LaTeX tables from `results/`.
 
 ## Citation
-Archived at DOI 10.5281/zenodo.21971273. Citation to the paper will be added at camera-ready.
+Citation to the paper will be added at camera-ready.
 
 ## Licenses
 Data: CC BY 4.0 (LICENSE-DATA). Code: MIT (LICENSE-CODE).
